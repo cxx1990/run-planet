@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#a3ceda"/><stop offset="1" stop-color="#fbe1b4"/></linearGradient>
+    <linearGradient id="field" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#cfdaa0"/><stop offset="1" stop-color="#a3bc86"/></linearGradient>
+
+  </defs>
+  <path fill="url(#sky)" d="M0 0h640v320H0z"/>
+  <circle cx="474" cy="62" r="39" fill="#fff4c6" opacity=".8"/>
+  <path d="M46 67q7-15 20-10 13-25 29-12 19-5 26 13 11-1 17 9Zm477 31q7-10 19-7 7-21 25-13 13-9 24 5 14-1 21 15Z" fill="#fff8df" opacity=".83"/>
+  <path d="M0 149q78-68 144-32t137 6q89-46 157-8t128-8q44-24 74-22v97H0Z" fill="#a1beac"/>
+  <path d="M0 167q83-39 191-16t190-10q92-24 141-7t118-13v94H0Z" fill="#76a58f"/>
+  <path d="M0 177q163-42 322-9t318-5v157H0Z" fill="url(#field)"/>
+  <path d="M0 258q79-20 187-18t161 22q98 17 292-12v16q-168 45-306 17-155-36-334-3Z" fill="#f7e0a5" opacity=".47"/>
+  <g fill="none" stroke="#728c6b" stroke-width="3" stroke-linecap="round" opacity=".68"><path d="m108 224-4-5m7 4 3-7m443 7-3-6m6 4 4-6m-37 85 2-5M75 280l-5-5"/></g>
+  <path d="m202 219 108-29 141 24-106 40Z" fill="#88bcb1" stroke="#608f84" stroke-width="3"/>
+  <path d="m202 219 143 35 106-40v8l-106 41-143-35Z" fill="#72a79e" stroke="#608f84" stroke-width="2"/>
+  <path d="m244 209 140 31m-108-40 137 30" stroke="#bcddc8" stroke-width="3"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="m261 112-1 112m111-129-1 113" fill="none" stroke="#5b7063" stroke-width="19"/>
+    <path d="m261 112-1 111" stroke="#e89265" stroke-width="13"/>
+    <path d="m371 95-1 112" stroke="#e3a05e" stroke-width="13"/>
+    <path d="m258 126-1 88m112-108-1 90" stroke="#ffce88" stroke-width="3"/>
+    <path d="m259 111 114-18" stroke="#50665d" stroke-width="14"/>
+    <path d="m259 109 114-18" stroke="#cbdccb" stroke-width="9"/>
+    <path d="m276 106 76-12" stroke="#f7eed1" stroke-width="3"/>
+    <circle cx="261" cy="110" r="9" fill="#ecaf6a" stroke="#7c7859" stroke-width="3"/>
+    <circle cx="371" cy="92" r="9" fill="#ecaf6a" stroke="#7c7859" stroke-width="3"/>
+    <circle cx="260" cy="108" r="3" fill="#ffe6a6"/><circle cx="370" cy="90" r="3" fill="#ffe6a6"/>
+  </g>
+</svg>
