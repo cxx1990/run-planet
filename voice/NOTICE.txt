@@ -1,0 +1,13 @@
+运动星球 · 伙伴普通话配音
+
+本目录的 WAV 文件根据游戏原创台词离线合成。合成工具使用 sherpa-onnx 和 hexgrad 发布的 Kokoro-82M-v1.1-zh 中文语音模型。Kokoro 模型卡列明 Apache License 2.0，并致谢龙猫数据提供获授权的专业中文训练语料。游戏发行包包含合成后的短音频，模型和推理程序只在制作阶段使用。
+
+Kokoro 模型卡
+https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh
+
+sherpa-onnx 及 Kokoro 模型转换说明
+https://github.com/k2-fsa/sherpa-onnx
+https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/kokoro.html
+
+Apache License 2.0
+https://www.apache.org/licenses/LICENSE-2.0
